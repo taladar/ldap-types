@@ -65,7 +65,7 @@ optional = true
 version = "1.4.1"
 
 [dev-dependencies.serde_json]
-version = "1.0.154"
+version = "1.0.157"
 
 [lints.clippy]
 allow_attributes = "deny"
