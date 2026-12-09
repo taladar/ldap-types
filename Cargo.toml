@@ -57,7 +57,7 @@ optional = true
 version = "0.3.0"
 
 [dependencies.serde]
-version = "1.0.229"
+version = "1.0.230"
 features = ["derive"]
 optional = true
 
